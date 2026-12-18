@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# File cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database lokal dan kredensial
+db.sqlite3
+.env
+
+# File statis hasil collectstatic & media lokal
+/staticfiles/
+/media/
+
+# File editor & OS
+.vscode/
+.idea/
+.DS_Store
