@@ -1,22 +1,42 @@
-# Virtual environment
-venv/
-.venv/
-env/
-
-# File cache Python
-__pycache__/
+# Python
 *.pyc
-*.pyo
+*~
+__pycache__
 
-# Database lokal dan kredensial
-db.sqlite3
+# Env
 .env
+myvenv/
+myenv/
+venv/
+env/
+ENV/
+.venv
 
-# File statis hasil collectstatic & media lokal
-/staticfiles/
-/media/
+# Database
+db.sqlite3
+db.sqlite3-journal
 
-# File editor & OS
-.vscode/
-.idea/
+# Django
+*.log
+local_settings.py
+/media
+
+# Static folder at project root
+/static/
+
+# macOS
+.*
 .DS_Store
+.fseventsd
+.Spotlight-V100
+
+# Windows
+Thumbs.db*
+ehthumbs*.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Visual Studio
+.vscode/
+.history/
+*.code-workspace
